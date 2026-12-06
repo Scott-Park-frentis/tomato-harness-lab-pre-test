@@ -9,7 +9,7 @@ import tomato.notify.NotifyService;
 /** 할 일 저장 · 상태 변경. 저장소는 메모리(서버를 끄면 사라진다) */
 public final class TaskService {
 
-    private static final List<String> STATUSES = Collections.unmodifiableList(Arrays.asList("todo", "done", "done"));
+    private static final List<String> STATUSES = Collections.unmodifiableList(Arrays.asList("todo", "doing", "done"));
 
     private static List<Task> tasks = new ArrayList<>();
     private static int nextId = 1;
